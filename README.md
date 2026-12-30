@@ -1,6 +1,5 @@
 ![FinchGuard — outbound controls for Claude Code](docs/banner.svg)
 
-[![Offline tests](https://github.com/biv0711/finchguard/actions/workflows/test.yml/badge.svg)](https://github.com/biv0711/finchguard/actions/workflows/test.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-98efb6)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-253a40)
 
