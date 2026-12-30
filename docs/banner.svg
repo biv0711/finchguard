@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>FinchGuard • Outbound controls for Claude Code</title>
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#344442"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="#0a1517"/>
+<rect width="1200" height="300" fill="url(#p)"/>
+<g font-family="monospace" fill="#9bf5bc">
+<text x="68" y="66" font-size="18" letter-spacing="4">LOCAL HTTPS FILTER</text>
+<text x="60" y="173" font-size="102" font-weight="bold" letter-spacing="-6" fill="#f0f4e9">Finch<tspan fill="#9bf5bc">Guard</tspan></text>
+<text x="69" y="236" font-size="26" fill="#bccdcb">Outbound controls for Claude Code</text></g>
+<g transform="translate(814,39)">
+<path d="M-38 182H49L150 81H355M-38 206H59L108 157H355" fill="none" stroke="#385651" stroke-width="3"/>
+<path fill="#9bf5bc" d="M0 198L96 100 132 37 191 16 244 52 287 65 238 86 202 157 133 187 80 175Z"/>
+<path fill="#4ebe90" d="M34 177L117 93 196 92 135 151Z"/>
+<path fill="#0a1517" d="M166 47L196 36 222 57 198 81Z"/>
+<circle cx="199" cy="55" r="6" fill="#f0f4e9"/>
+<path fill="#ff9564" d="M244 52L287 65 238 86Z"/>
+<path d="M132 187L149 207H167M163 176L187 207H207" stroke="#ff9564" stroke-width="6" fill="none"/>
+</g></svg>
